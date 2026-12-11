@@ -2,7 +2,7 @@ name: ChatGPT product feed
 
 on:
   schedule:
-    - cron: '17 2 * * *'   # every day at 02:17 UTC (04:17 Bulgarian time)
+        - cron: '17 21 * * *'   # every day at 21:17 UTC (23:17 Bulgarian time)
   workflow_dispatch:        # "Run workflow" button for a manual run
 
 permissions:
